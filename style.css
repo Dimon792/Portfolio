@@ -1,0 +1,165 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: monospace;
+}
+
+.About{
+    transition: 1s;
+}
+
+.About:hover{
+    transition: 1s;
+    color: rgb(106, 186, 255);
+}
+
+.reg{
+    transition: 1s;
+}
+
+.signin{
+    transition: 1s;
+}
+
+.signin:hover{
+    transition: 1s;
+    color: rgb(106, 186, 255);
+}
+
+.reg:hover{
+    transition: 1s;
+    color: rgb(106, 186, 255);
+}
+
+header{
+    background-color: antiquewhite;
+    height: 100vh;
+}
+
+.nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: bisque;
+    color: coral;
+}
+
+.logo{
+    width: 20vw;
+    height:  15vh;
+    background-color: brown;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+    transition: 1s;
+}
+
+.logo:hover{
+    animation-name: Rotate;
+    animation-duration: 2s;
+    width: 15vw;
+    height: 10vh;
+    clip-path: polygon(8% 61%, 34% 61%, 35% 100%, 65% 100%, 68% 65%, 92% 64%, 96% 100%, 66% 99%, 68% 28%, 34% 29%, 33% 100%, 1% 100%);
+    transition: 1s;
+}
+
+@keyframes Rotate{
+    0%{
+        transform: rotate(0deg);
+    }
+    50%{
+        transform: rotate(360deg);
+    }
+    100%{
+        transform: rotate(0deg);
+        background-color: cadetblue;
+    }
+}
+
+.map{
+    background-color: burlywood;
+    border-radius: 15px;
+    transition: 0.5s;
+}
+
+
+
+
+
+.mappp{
+    height: 40vh;
+    transition: 0.5s;
+    animation-name: rootit;
+    animation-duration: 3s;
+}
+
+.mappp:hover{
+    height: 45vh;
+    transition: 1s;
+}
+
+@keyframes rootit{
+    0%{
+        transform: rotate(5deg);
+    }
+
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+.video{
+    border-radius: 15px;
+}
+
+.stickwar{
+    color: rgb(255, 204, 0);
+}
+
+.legacy{
+    color: black;
+    transition: 0.5s;
+}
+
+.legacy:hover{
+    color:brown;
+    transition: 1s;
+}
+
+.stickman{
+    border-radius: 15px;
+    transition: 0.5s;
+}
+
+.stickman:hover{
+    transition: 1s;
+    animation-name: STICKTATE;
+    animation-duration: 5s;
+}
+
+.preview{
+    border-radius: 15px;
+    transition: 0.5s;
+    width: 15vw;
+}
+
+.preview:hover{
+    transition: 1s;
+    animation-name: STICKTATE;
+    animation-duration: 5s;
+}
+
+@keyframes STICKTATE{
+    0%{
+        transform: rotate(0deg);
+    }
+
+    50%{
+        transform: rotate(360deg);
+    }
+
+    100%{
+        transform: rotate(0deg);
+    }
+}
